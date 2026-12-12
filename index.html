@@ -149,6 +149,7 @@
   .card:hover{border-color:rgba(255,150,100,.45)}
   .card:hover::before{opacity:1}
   .card .top{display:flex;justify-content:space-between;align-items:flex-start;transform:translateZ(34px)}
+  .card .glyph svg{width:36px;height:36px;display:block}
   .card .glyph{width:58px;height:58px;border-radius:17px;background:var(--grad);display:flex;align-items:center;justify-content:center;
     font-family:"Space Grotesk";font-weight:700;font-size:26px;color:#fff;box-shadow:0 14px 34px rgba(255,71,101,.35)}
   .card .status{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#ffb38a;border:1px solid rgba(255,160,120,.4);padding:6px 13px;border-radius:999px}
@@ -309,30 +310,30 @@
 <script>
 /* ---------- content ---------- */
 var projects = [
-  {g:"T", name:"Turnmark", role:"Founder · Flagship product", status:"Live",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><rect x="7" y="9" width="34" height="8" rx="4" fill="#fff"/><rect x="20" y="9" width="8" height="30" rx="4" fill="#fff"/><circle cx="37" cy="37" r="4.5" fill="#fff" opacity=".85"/></svg>', bg:'linear-gradient(135deg,#ff6b2b,#ff4765)', name:"Turnmark", role:"Founder · Flagship product", status:"Live",
    text:"QR queue management and roster-validated attendance for schools, hospitals, banks and events. Scan, join, leave the line. Offline-first check-in judged by capture time, live tickets, bookings, AI-generated assignments with instant marking, and an admin panel. Different lecturers run real classes on it every day.",
    tags:["Next.js","TypeScript","Supabase","Clerk","Paystack","Offline-first","AI assignments"],
    link:"https://turnmark.conchportal.com", linkText:"Visit Turnmark"},
-  {g:"A", name:"Afrifounda · Ada", role:"Founder · AI employee", status:"Building",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><path d="M24 7 L41 41 H33.5 L24 20.5 L14.5 41 H7 Z" fill="#fff"/><rect x="17.5" y="30" width="13" height="4.6" rx="2.3" fill="#fff"/><circle cx="39" cy="10" r="3.4" fill="#fff" opacity=".9"/></svg>', bg:'linear-gradient(135deg,#0ea5e9,#2563eb)', name:"Afrifounda · Ada", role:"Founder · AI employee", status:"Building",
    text:"Ada is an AI employee for African businesses. She builds your website, runs your shop inside WhatsApp and Instagram DMs, takes orders and collects payment in local currency. Build first, sign in to claim.",
    tags:["AI agents","WhatsApp","Paystack","Flutterwave","Next.js"]},
-  {g:"F", name:"FRONTA", role:"Founder · Autonomous front desk", status:"Building",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><path d="M11 41 V21 a13 13 0 0 1 26 0 V41 h-7.5 V21 a5.5 5.5 0 0 0 -11 0 V41 Z" fill="#fff"/><circle cx="31.5" cy="31" r="2.6" fill="#fff"/></svg>', bg:'linear-gradient(135deg,#8b5cf6,#4f46e5)', name:"FRONTA", role:"Founder · Autonomous front desk", status:"Building",
    text:"One intelligent desk for every organisation. Visitor intake, smart routing to the right staff, bookings, queue tickets and role-gated record release with a full audit log. Software first, hospitals as the first wedge.",
    tags:["Next.js","Clerk","Supabase","Role-based access"]},
-  {g:"K", name:"KinShield", role:"Founder · Family safety", status:"Prototype",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><path d="M24 5 L39 10.5 V22 c0 9.5 -6.4 16 -15 21 C15.4 38 9 31.5 9 22 V10.5 Z" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="19" cy="20" r="3.2" fill="#fff"/><circle cx="29" cy="20" r="3.2" fill="#fff"/><path d="M15.5 30.5 a8.5 8.5 0 0 1 17 0" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></svg>', bg:'linear-gradient(135deg,#14b8a6,#059669)', name:"KinShield", role:"Founder · Family safety", status:"Prototype",
    text:"The family safe word, enforced. An enforced verification and payment cool-off system that protects families from AI voice and video impersonation scams before money moves.",
    tags:["Security","Verification","Payments"]},
-  {g:"O", name:"OneCart", role:"Founder · Shopping aggregator", status:"Building",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><path d="M6 10 h5 l4.2 22 h21.6 l4.4 -15 H14" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="40" r="4.6" fill="#fff"/><path d="M24 21 v7 M20.5 24.5 h7" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>', bg:'linear-gradient(135deg,#f59e0b,#f97316)', name:"OneCart", role:"Founder · Shopping aggregator", status:"Building",
    text:"Every store in one search. OneCart searches Amazon, Walmart, Jumia, Konga, AliExpress and more in one place, compares prices in your currency, and sends you to the store to pay.",
    tags:["E-commerce","Price comparison","Global"]},
-  {g:"S", name:"StitchBook", role:"Founder · Tailor order book", status:"Live",
+  {logo:'<svg viewBox="0 0 48 48" fill="none"><path d="M34 13.5 a8.5 8.5 0 1 0 1.8 11.2 a8.5 8.5 0 1 1 -1.8 11.3" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="5.5 4.5"/><circle cx="36.5" cy="11" r="3.2" fill="#fff"/></svg>', bg:'linear-gradient(135deg,#ec4899,#e11d48)', name:"StitchBook", role:"Founder · Tailor order book", status:"Live",
    text:"The tailor's paper measurement book, on the phone. Orders, measurements in inches with one-tap reuse, balances, due dates and printable slips. A boring job nobody wanted to digitise, so I did.",
    tags:["PWA","Offline","Naira-first"]}
 ];
 var skills = ["Next.js","React","TypeScript","Node.js","Supabase","PostgreSQL","Clerk Auth","Paystack","Tailwind CSS","AI Agents","WhatsApp APIs","Vercel","GitHub","Three.js","Product Design","Offline-first Apps"];
 
 document.getElementById('cards').innerHTML = projects.map(function(p){
-  return '<article class="card reveal"><div class="top"><div class="glyph">'+p.g+'</div><div class="status">'+p.status+'</div></div>'
+  return '<article class="card reveal"><div class="top"><div class="glyph" style="background:'+p.bg+'">'+p.logo+'</div><div class="status">'+p.status+'</div></div>'
     + '<h3>'+p.name+'</h3><div class="role">'+p.role+'</div><p>'+p.text+'</p>'
     + '<div class="tags">'+p.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'
     + (p.link ? '<a class="visit" href="'+p.link+'" target="_blank" rel="noopener">'+p.linkText+' &#8594;</a>' : '')
