@@ -669,8 +669,8 @@ document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     group.position.x = w > 900 ? 3.3 : 0;
-    group.position.y = w > 900 ? .1 : 2.1;
-    var s = w > 900 ? .82 : .5;
+    group.position.y = w > 900 ? .1 : 1.85;
+    var s = w > 900 ? .82 : .64;
     group.scale.set(s, s, s);
   }
   window.addEventListener('resize', resize);
