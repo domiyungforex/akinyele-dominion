@@ -149,6 +149,7 @@
   .card:hover{border-color:rgba(255,150,100,.45)}
   .card:hover::before{opacity:1}
   .card .top{display:flex;justify-content:space-between;align-items:flex-start;transform:translateZ(34px)}
+  .card .glyph img{width:58px;height:58px;object-fit:cover;border-radius:17px;display:block}
   .card .glyph svg{width:36px;height:36px;display:block}
   .card .glyph{width:58px;height:58px;border-radius:17px;background:var(--grad);display:flex;align-items:center;justify-content:center;
     font-family:"Space Grotesk";font-weight:700;font-size:26px;color:#fff;box-shadow:0 14px 34px rgba(255,71,101,.35)}
@@ -310,7 +311,7 @@
 <script>
 /* ---------- content ---------- */
 var projects = [
-  {logo:'<svg viewBox="0 0 48 48" fill="none"><rect x="7" y="9" width="34" height="8" rx="4" fill="#fff"/><rect x="20" y="9" width="8" height="30" rx="4" fill="#fff"/><circle cx="37" cy="37" r="4.5" fill="#fff" opacity=".85"/></svg>', bg:'linear-gradient(135deg,#ff6b2b,#ff4765)', name:"Turnmark", role:"Founder · Flagship product", status:"Live",
+  {logo:'<img src="turnmark-logo.webp" alt="Turnmark logo">', bg:'transparent', name:"Turnmark", role:"Founder · Flagship product", status:"Live",
    text:"QR queue management and roster-validated attendance for schools, hospitals, banks and events. Scan, join, leave the line. Offline-first check-in judged by capture time, live tickets, bookings, AI-generated assignments with instant marking, and an admin panel. Different lecturers run real classes on it every day.",
    tags:["Next.js","TypeScript","Supabase","Clerk","Paystack","Offline-first","AI assignments"],
    link:"https://turnmark.conchportal.com", linkText:"Visit Turnmark"},
